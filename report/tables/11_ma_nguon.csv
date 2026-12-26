@@ -1,0 +1,9 @@
+﻿Thành phần,Vai trò
+src/dt124/features.py,"Đọc tệp EML và tạo dãy đặc trưng của v1, v2"
+src/dt124/dataset.py,"Tải dữ liệu, lọc bản sao, ghép nhóm và lưu thông tin nguồn"
+src/dt124/summary.py,"Đếm số thư có từng trường, chỉ báo và kích thước nhóm"
+src/dt124/model.py,"Cài đặt hồi quy logistic, hai bộ tối ưu và cách chia theo nhóm"
+src/dt124/evaluation.py,"Chọn ngưỡng, tính chỉ số và xuất dự đoán"
+scripts/run_final_experiments.py,Tạo thư mô phỏng và chạy các thí nghiệm cuối kỳ
+".python-version, environment.lock, requirements.lock",Ghi phiên bản Python và các thành phần cần để chạy
+README.md và docs/LABELING_GUIDE.md,Cách chạy chương trình và quy trình đề xuất để gán nhãn

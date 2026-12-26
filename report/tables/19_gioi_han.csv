@@ -1,0 +1,9 @@
+﻿Giới hạn,Điều chưa thể kết luận hoặc cần kiểm tra thêm
+Tuổi của bộ thư,Tần suất HTTPS và kết quả xác thực trong bản Enron này có thể khác thư đang sử dụng hiện nay.
+Thiếu nhãn độc lập,"Chưa tính được precision, recall hay F1 cho Enron. Việc đổi seed ba lần chỉ thay đổi cách chia một bộ mô phỏng."
+Trường không thay đổi,"Chưa đo được đóng góp của SPF, DKIM và tệp đính kèm đối với F1. Thư tự tạo chỉ kiểm tra được cách đọc trường và cách bật cờ."
+Giới hạn của bộ đọc,Bộ đọc tìm URL trong hai triệu ký tự đầu mỗi phần văn bản. Các liên kết sau giới hạn có thể bị bỏ qua.
+Cách ghép nhóm,Hai chuỗi có cùng tiêu đề có thể bị gộp nhầm. Các thư gần giống nhau nhưng khác mã băm và khác Message-ID vẫn có thể còn trong dữ liệu.
+Bản sao dữ liệu,Mã SHA-256 nhận diện tệp cục bộ. Chưa kiểm chứng được từng byte của toàn tệp với bản lưu tại CMU.
+Khác đối tượng nghiên cứu,"Bài báo đo trên tên miền. Muốn lặp lại số liệu đó phải có danh sách và lịch sử DNS, TLS của cùng giai đoạn."
+Điều kiện đo,Các lượt đo dùng một máy Windows 11. Chưa đo trên máy khác hoặc khi nhiều người dùng web cùng lúc.

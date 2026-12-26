@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "python": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "script_sha256": "7e092cd3c59442895358bafa5c407d49795a24460fa014ba08cc5737394bfd51",
+  "pipeline_sha256": {
+    "dt124.evaluation": "79c9c150cd5974b1e9f5571d5237d0cc20ea8fc2e7c6199093cc975b6ab633d7",
+    "dt124.features": "8e20b2300980e8cd71952c49c2d785daf897ee1e0b567d7033e2fc826f3c7e0e",
+    "dt124.model": "25448a45e5983369670e8e1cf9356b4e97b1b6e12c1d88a7afaa66b01bac10cf"
+  },
+  "historical_artifacts_sha256": {
+    "solver-comparison-run-01.json": "d04ca5d3c83677790a2d84df48bc7941da16fc5c05301920e81de9f6b9c7cf3f",
+    "solver-comparison-run-02.json": "4bd092988fbe181d75866c245fe8b103fec8fa5683c5f567de53205613cf73ff",
+    "solver-comparison-run-03.json": "62b5a529063357b2ab3f82bea0640f212bddc253907262e6d01e6e56caf1c75b"
+  },
+  "controlled_solver": {
+    "rows": 5000,
+    "columns": 33,
+    "shared_l2": 0.1,
+    "legacy_l2_argument": 500.0,
+    "gradient_target": 5e-07,
+    "legacy_step": 0.2,
+    "max_iterations": 1000
+  },
+  "fixture": {
+    "kind": "generated metadata via synthetic EML and production parser",
+    "source": "local fixture generator; no Enron records or labels",
+    "generator_seed": 124,
+    "groups": 300,
+    "records_per_group": 3,
+    "positive_group_probability": 0.22,
+    "design_note": "The generator intentionally varies morphology, route and header signals with overlapping rates by simulated type to exercise both v1 and v2. Metrics describe this scenario only."
+  },
+  "paired_bootstrap": {
+    "oof_seed": 17,
+    "bootstrap_seed": 12417,
+    "replicates": 2000,
+    "resample_unit": "whole group"
+  }
+}

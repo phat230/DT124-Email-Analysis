@@ -1,0 +1,5 @@
+﻿Công đoạn,Đầu vào,Đầu ra
+Đọc dữ liệu,Tệp nén hoặc thư mục,"Thư nằm trong giới hạn dung lượng, mã băm và khóa nhận diện bản sao"
+Trích thông tin,Từng thư EML,"Trường đầu thư, kết quả xác thực đã ghi, thuộc tính URL và thông tin đính kèm"
+Tổng hợp,Tệp JSONL,"Số thư đọc được, số thư có từng trường và kích thước nhóm"
+Phân loại,Tệp JSONL và nhãn,"Điểm, ngưỡng, dự đoán và thời gian huấn luyện của từng lượt"

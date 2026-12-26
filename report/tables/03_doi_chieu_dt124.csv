@@ -1,0 +1,8 @@
+﻿Nội dung,Nghiên cứu tên miền [1],Cách thực hiện trong DT124
+Dữ liệu,Danh sách tên miền do CDA cung cấp,"Thư Enron để đo độ bao phủ, thư mô phỏng để đánh giá phân loại"
+Đơn vị đếm,Phân biệt FQDN và tên miền đăng ký,Đếm riêng thư và cặp giao thức – tên máy chủ trong từng thư
+TLS,Tra lịch sử cấp chứng chỉ,Chỉ đọc chuỗi HTTPS trong thư. Không kiểm tra chứng chỉ của máy chủ.
+Dữ liệu thiếu,Tách miền thiếu kết quả khỏi miền không bị gắn cờ,Tách thư thiếu trường xác thực khỏi thư có kết quả xác thực thất bại
+Thời gian,"Ước lượng qua ngày phát hiện và lịch sử DNS, TLS",Trường Date chỉ cho biết thời điểm ghi trên thư. Không suy ra được thời gian hoạt động của trang.
+Đánh giá,Tỷ lệ tên miền bị dịch vụ đánh dấu,Tỷ lệ thư đọc được trên Enron và F1 trên tập mô phỏng có nhãn
+Tái lập,Cần danh sách và lịch sử quan sát của đối tác,"Lưu mã băm đầu vào, cấu hình, nhóm thư và dự đoán từng lượt"

@@ -1,0 +1,19 @@
+{
+  "archive": "enron_mail_20150507.tar.gz",
+  "archive_sha256": "b3da1b3fe0369ec3140bb4fbce94702c33b7da810ec15d718b3fadf5cd748ca7",
+  "method": "Streaming tar; inspect outer MIME header fields only, up to the first blank line or 256 KiB.",
+  "marker_scope": "Case-insensitive standard header markers, without interpreting MIME payloads.",
+  "counts": {
+    "content_type_present": 517398,
+    "content_disposition_present": 0,
+    "multipart_content_type": 0,
+    "message_content_type": 0,
+    "encapsulated_message_content_type": 0,
+    "attachment_content_disposition": 0,
+    "filename_or_name_parameter": 0,
+    "candidate_messages": 517401,
+    "headers_without_blank_separator": 0
+  },
+  "wall_seconds_including_sha256": 57.892027600086294,
+  "python_version": "3.13.2"
+}

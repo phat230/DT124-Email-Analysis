@@ -1,0 +1,178 @@
+{
+  "dataset": {
+    "messages": 517401,
+    "parsed": 517401,
+    "coverage": 1.0,
+    "url_messages": 77937,
+    "groups": 159684,
+    "auth_headers": 0,
+    "attachments": 0,
+    "version": "CMU Enron Email Dataset, May 7 2015 release",
+    "archive_sha256": "b3da1b3fe0369ec3140bb4fbce94702c33b7da810ec15d718b3fadf5cd748ca7",
+    "processing_seconds": 1458.651124
+  },
+  "results": [
+    {
+      "seed": 17,
+      "v1_f1": 0.3208191126279863,
+      "v2_f1": 0.4549180327868853,
+      "v2_tuned_f1": 0.4158415841584158,
+      "v1_ap": 0.29583650485951696,
+      "v2_ap": 0.4263453324041237,
+      "v1_fp": 63,
+      "v2_fp": 194,
+      "v1_fn": 136,
+      "v2_fn": 72
+    },
+    {
+      "seed": 41,
+      "v1_f1": 0.2780748663101605,
+      "v2_f1": 0.42253521126760557,
+      "v2_tuned_f1": 0.4151785714285714,
+      "v1_ap": 0.24803046374634435,
+      "v2_ap": 0.31284561835854985,
+      "v1_fp": 139,
+      "v2_fp": 209,
+      "v1_fn": 131,
+      "v2_fn": 78
+    },
+    {
+      "seed": 73,
+      "v1_f1": 0.3085714285714286,
+      "v2_f1": 0.4335378323108385,
+      "v2_tuned_f1": 0.41426146010186754,
+      "v1_ap": 0.2714211682929267,
+      "v2_ap": 0.38074377182124364,
+      "v1_fp": 113,
+      "v2_fp": 200,
+      "v1_fn": 129,
+      "v2_fn": 77
+    }
+  ],
+  "optimizer": {
+    "pairs": [
+      {
+        "seed": 17,
+        "v1_seconds": 9.944014000007883,
+        "v2_seconds": 0.4321625999873504,
+        "speedup": 23.009890259589675
+      },
+      {
+        "seed": 41,
+        "v1_seconds": 10.494181499932893,
+        "v2_seconds": 0.4761368000181392,
+        "speedup": 22.0402655277498
+      },
+      {
+        "seed": 73,
+        "v1_seconds": 10.959224999998696,
+        "v2_seconds": 0.5218660000246018,
+        "speedup": 21.000074730835227
+      }
+    ],
+    "mean_speedup": 22.016743506058233,
+    "mean_v1_seconds": 10.465806833313158,
+    "mean_v2_seconds": 0.47672180001003045
+  },
+  "historical_optimizer": {
+    "pairs": [
+      {
+        "run": 1,
+        "seed": 17,
+        "v1_seconds": 7.885240299976431,
+        "v2_seconds": 0.2750557000981644,
+        "speedup": 28.667794549112322,
+        "source_sha256": "d04ca5d3c83677790a2d84df48bc7941da16fc5c05301920e81de9f6b9c7cf3f"
+      },
+      {
+        "run": 2,
+        "seed": 17,
+        "v1_seconds": 7.928048099973239,
+        "v2_seconds": 0.2727493999991566,
+        "speedup": 29.067151385109387,
+        "source_sha256": "4bd092988fbe181d75866c245fe8b103fec8fa5683c5f567de53205613cf73ff"
+      },
+      {
+        "run": 3,
+        "seed": 17,
+        "v1_seconds": 7.931484199943952,
+        "v2_seconds": 0.25364729994907975,
+        "speedup": 31.269736368320164,
+        "source_sha256": "62b5a529063357b2ab3f82bea0640f212bddc253907262e6d01e6e56caf1c75b"
+      }
+    ],
+    "scope": "archived computational benchmark with distinct original objectives"
+  },
+  "bootstrap": {
+    "metric": "f1_synthetic_positive",
+    "oof_seed": 17,
+    "random_seed": 12417,
+    "replicates": 2000,
+    "groups": 300,
+    "method": "95% paired group bootstrap percentile interval, inclusive empirical quantiles",
+    "scope": "Conditional on this one generated fixture and its fixed out-of-fold predictions; models are not refit.",
+    "comparisons": [
+      {
+        "before": "previous_variant",
+        "after": "variant_fixed_threshold",
+        "point_difference": 0.1340989201588989,
+        "ci_95": [
+          0.02415882414318244,
+          0.245747441077011
+        ]
+      },
+      {
+        "before": "variant_fixed_threshold",
+        "after": "variant",
+        "point_difference": -0.03907644862846943,
+        "ci_95": [
+          -0.08228220358067787,
+          -0.0016785207929464502
+        ]
+      },
+      {
+        "before": "previous_variant",
+        "after": "variant",
+        "point_difference": 0.09502247153042948,
+        "ci_95": [
+          -0.02077924452596621,
+          0.20795293363830097
+        ]
+      }
+    ]
+  },
+  "models": {
+    "training_messages": 900,
+    "groups": 300,
+    "positive": 183,
+    "negative": 717,
+    "v1_features": 15,
+    "v2_features": 33
+  },
+  "samples": [
+    {
+      "id": "normal",
+      "name": "Thư thông thường",
+      "description": "Một URL HTTPS và From trùng miền Reply-To.",
+      "sha256": "a57f641df0cf3dc3b32a5817bcba4ce557e18ebfea41bdf820dd29deb0829c58"
+    },
+    {
+      "id": "review",
+      "name": "Thư cần xem lại",
+      "description": "Reply-To khác miền, SPF/DKIM khai báo lỗi, URL dùng IP và có tệp .txt.",
+      "sha256": "cb00c85f6c1f674296686206426cfc020bda15a4bcb6aa051066e428f617a871"
+    },
+    {
+      "id": "duplicate",
+      "name": "Bản sao của thư thường",
+      "description": "Giống từng byte với thư thường. Có thể kiểm tra bằng SHA-256.",
+      "sha256": "a57f641df0cf3dc3b32a5817bcba4ce557e18ebfea41bdf820dd29deb0829c58"
+    }
+  ],
+  "provenance_sha256": {
+    "enron_manifest": "83be08e7e464735061b7a329d56a91a1989af70444ba995514f95592265ec48f",
+    "enron_summary": "1db9491b394f2e75232b3dca69b5746848234f341255cdda61a28a8b1ef55da6",
+    "experiment_summary": "75714d7da6a1a5ca1b0612489d8ce56b6a8c30669a352f7d6a805bdc44ad08c3",
+    "synthetic_cv_by_seed": "532cf31d2ac17234244ee79702bc6a5da3d1aef68b2f27f6cb9e97ce86a9c69c"
+  }
+}

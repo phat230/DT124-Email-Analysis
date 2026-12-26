@@ -1,0 +1,11 @@
+﻿Quan sát,Số lượng,Tỷ lệ hoặc đơn vị
+Thư đầu vào,517.401,100% thư đầu vào
+Đọc thành công,517.401,100% thư đầu vào
+Lỗi đọc hoặc thư vượt kích thước,0,0% thư đầu vào
+Bản sao theo nội dung / Message-ID,0 / 0,Thư
+"From, Date, Message-ID, Subject",517.401 mỗi trường,100% thư duy nhất
+To,495.554,"95,778% thư duy nhất"
+Cc và Bcc,127.881 mỗi trường,"24,716% thư duy nhất"
+"Authentication-Results, Received-SPF, DKIM-Signature",0 mỗi trường,0% thư duy nhất
+Có URL trích được,77.937,"15,063% thư duy nhất"
+Có thông tin tệp đính kèm,0,0% thư duy nhất

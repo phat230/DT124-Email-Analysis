@@ -1,0 +1,8 @@
+﻿Thông tin cần kiểm tra,Tệp lưu kết quả
+"Nguồn, phiên bản, thời điểm tải và mã SHA-256",docs/ENRON_DATA_MANIFEST.json
+"Số thư đọc được, dung lượng và thời gian xử lý",data/processed/manifest.json
+Tần suất các trường và kích thước nhóm,data/processed/summary.json
+Cấu hình và mã băm của các tệp đầu vào,experiment_config.json và config.json
+Nhóm huấn luyện và kiểm tra ở từng vòng,fold_assignments.csv và inner_fold_assignments.csv
+"Chỉ số theo lượt, thời gian học và hội tụ",metrics.json và run.log
+"Điểm từng thư, hệ số hồi quy và lỗi phân loại","predictions.csv, coefficients.csv và error_analysis.csv"

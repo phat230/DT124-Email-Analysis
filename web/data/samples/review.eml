@@ -1,0 +1,25 @@
+From: lab@accounts.example
+To: student@classroom.example
+Date: Sun, 06 Dec 2026 10:00:00 +0700
+Subject: Thu minh hoa metadata
+Message-ID: <flagged@dt124.example>
+Reply-To: contact@reply.example
+Authentication-Results: mx.classroom.example; spf=softfail; dkim=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dt124_demo_mime_boundary"
+
+--dt124_demo_mime_boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Synthetic metadata test. Reference: http://192.0.2.20:8080/minh-hoa
+
+--dt124_demo_mime_boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename="ghi-chu.txt"
+MIME-Version: 1.0
+
+Inert attachment for metadata only.
+
+--dt124_demo_mime_boundary--

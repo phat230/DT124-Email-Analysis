@@ -1,0 +1,9 @@
+﻿Điểm cần lưu ý [1],Ảnh hưởng đến kết quả
+Nguồn dữ liệu chính là CDA,Danh sách chỉ bao gồm các trường hợp đối tác phát hiện. Các chiến dịch nằm ngoài phạm vi theo dõi có thể bị bỏ sót.
+Quy trình thu thập chỉ được công bố một phần,Người đọc khó tự lập lại danh sách đầu vào vì một số bước thuộc quy trình nội bộ của đối tác.
+Có bước xác nhận thủ công,Người kiểm tra có thể nhận nhầm hoặc bỏ qua một tên miền. Sai sót này ảnh hưởng cả số lượng lẫn tỷ lệ báo cáo.
+Khách hàng tập trung ở một số ngành,Dịch vụ tài chính và chuyển phát xuất hiện nhiều. Cơ cấu thương hiệu trong mẫu có thể khác các ngành khác.
+Tên miền tồn tại ngắn,Một trang có thể ngừng hoạt động trước khi được ghi nhận. Nhóm miền này dễ bị thiếu trong mẫu.
+Cách tính ngày hoạt động,Ngày phát hiện có thể muộn hơn ngày trang bắt đầu hoạt động. Bản ghi DNS có thể tồn tại sau khi trang đã bị gỡ.
+Dữ liệu lịch sử có giới hạn,Cần có bản ghi DNS và TLS đúng giai đoạn để kiểm tra lại mốc thời gian của từng miền.
+Giao diện truy vấn,API và trang công khai của Google xử lý khác nhau khi chỉ một số miền con bị gắn cờ. Cần ghi rõ nơi và thời điểm lấy kết quả.

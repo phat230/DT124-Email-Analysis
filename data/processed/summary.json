@@ -1,0 +1,44 @@
+{
+  "attachment_extension_counts": {},
+  "attachment_mime_counts": {},
+  "attachment_total": 0,
+  "authentication_claim_counts": {
+    "dkim_claims_present": 0,
+    "dmarc_claims_present": 0,
+    "spf_claims_present": 0
+  },
+  "authentication_header_counts": {},
+  "created_at_utc": "2026-12-06T13:39:22.059644+00:00",
+  "dkim_signature_syntax_counts": {},
+  "feature_bytes": 566725533,
+  "features_path": "data\\processed\\features.jsonl",
+  "features_sha256": "aebdf4fb91bb9f499fa9d5071ffdb1848fda65a4c06a8736a4d457d5a6cd7683",
+  "header_presence_counts": {
+    "bcc": 127881,
+    "cc": 127881,
+    "date": 517401,
+    "from": 517401,
+    "message-id": 517401,
+    "subject": 517401,
+    "to": 495554
+  },
+  "privacy_note": "Published aggregate counts only. Per-group identifiers and message-level records are omitted.",
+  "safe_indicator_counts": {
+    "unusual_url_metadata": 3625
+  },
+  "split_groups": {
+    "count": 159684,
+    "largest_group_size": 1124,
+    "singleton_count": 75016
+  },
+  "unique_messages": 517401,
+  "url_property_counts": {
+    "ip_literal": 2962,
+    "nonstandard_port": 1198
+  },
+  "url_scheme_counts": {
+    "http": 136263,
+    "https": 1804
+  },
+  "url_total": 138067
+}

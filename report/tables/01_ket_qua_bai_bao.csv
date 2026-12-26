@@ -1,0 +1,7 @@
+﻿Chỉ số,Kết quả theo Agarwal và Vasek [1],Vị trí trong bài
+Quy mô mẫu,15.975 FQDN thuộc 15.126 tên miền đăng ký,Bảng 1
+Thời gian hoạt động,"Trên 14.112 tên miền có đủ dữ liệu, trung vị là 1 ngày, trung bình là 8,6 ngày.",Lifetime of domains
+Chứng chỉ TLS,"Hơn 79,3% tên miền được cấp chứng chỉ TLS.",TLS certificates
+Hạ tầng,Khoảng 26% tên miền trong mẫu dùng Cloudflare.,ASes
+VirusTotal,12.206 tên miền bị ít nhất một công cụ đánh dấu độc hại. Có 503 tên miền thiếu kết quả.,Bảng 11
+Google Safe Browsing,"API đánh dấu 3.012 tên miền (19,9%). Trang công khai ghi 3.981 miền không an toàn và 1.898 miền có một số trang không an toàn.",Bảng 12

@@ -1,0 +1,5 @@
+setuptools==75.8.0
+# Setuptools is only required to build/install the package.
+# Runtime dependencies are Python 3.11+ standard library only.
+# Exact local runtime used for current artifacts: Python 3.13.2 (see .python-version).
+# No third-party packages are required by the implementation or test suite.

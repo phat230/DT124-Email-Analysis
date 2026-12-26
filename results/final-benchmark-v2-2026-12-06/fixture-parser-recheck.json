@@ -1,0 +1,19 @@
+{
+  "benchmark_feature_module_sha256": "8e20b2300980e8cd71952c49c2d785daf897ee1e0b567d7033e2fc826f3c7e0e",
+  "recheck_feature_module_sha256": "227b353e6bc5406487fafe791430bfa87462dd958764dcd2907fceaf0fdb8ec5",
+  "fixture_checks": [
+    {
+      "artifact": "synthetic_features.jsonl",
+      "recorded_sha256": "047fa11d3a3a65b8b959af076f744adf7a43cd3d5dde026f133c044e229153ad",
+      "regenerated_sha256": "047fa11d3a3a65b8b959af076f744adf7a43cd3d5dde026f133c044e229153ad",
+      "byte_identical": true
+    },
+    {
+      "artifact": "synthetic_labels.csv",
+      "recorded_sha256": "c3eee260ef5b380e72687f7b47c64dad9c5e9d5195c5b0b1553a33db03a0f218",
+      "regenerated_sha256": "c3eee260ef5b380e72687f7b47c64dad9c5e9d5195c5b0b1553a33db03a0f218",
+      "byte_identical": true
+    }
+  ],
+  "note": "Flat fixture regeneration after attachment branch hardening is byte-identical. The original artifacts and benchmark provenance remain unchanged."
+}

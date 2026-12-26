@@ -1,0 +1,8 @@
+Environment used to produce the current research artifacts
+Python implementation: CPython
+Python version: 3.13.2
+Platform: Windows 11 (10.0.26300)
+Runtime dependencies: Python standard library only
+Build dependency: setuptools==75.8.0
+Project support range: Python >=3.11 (see pyproject.toml)
+Note: this file records the measured environment; it does not claim binary reproducibility across operating systems.

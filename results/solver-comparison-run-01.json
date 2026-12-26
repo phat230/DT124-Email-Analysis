@@ -1,0 +1,29 @@
+{
+  "benchmark_kind": "synthetic_same_matrix_compute_comparison_not_phishing_effectiveness",
+  "seed": 17,
+  "rows": 5000,
+  "features": 33,
+  "positive_rows": 863,
+  "negative_rows": 4137,
+  "models": {
+    "previous_gradient_descent": {
+      "fit_wall_seconds": 7.885240299976431,
+      "predict_wall_seconds": 0.021907699992880225,
+      "fit_rows_per_second": 634.096084556224,
+      "iterations": 400,
+      "converged": false,
+      "predictions_created": 5000
+    },
+    "upgraded_lbfgs": {
+      "fit_wall_seconds": 0.2750557000981644,
+      "predict_wall_seconds": 0.024200199986808002,
+      "fit_rows_per_second": 18178.136276454385,
+      "iterations": 8,
+      "converged": true,
+      "predictions_created": 5000
+    }
+  },
+  "comparison_note": "Same synthetic rows/features; objectives differ because v1 reproduces the interim L2 scaling and v2 uses a sample-size-stable penalty.",
+  "python_version": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

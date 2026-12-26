@@ -1,0 +1,10 @@
+﻿Đại lượng,Cách tính và ý nghĩa
+Độ bao phủ,Số thư đọc thành công chia cho tổng số thư đầu vào
+Precision,"TP/(TP + FP), tỷ lệ cảnh báo đúng trong số thư cần xem"
+Recall,"TP/(TP + FN), tỷ lệ thư dương mà mô hình tìm được"
+F1 lớp dương,"2TP/(2TP + FP + FN), trung bình điều hòa của precision và recall"
+Độ đặc hiệu,"TN/(TN + FP), tỷ lệ thư âm được nhận đúng"
+Độ chính xác cân bằng,Trung bình cộng của recall và độ đặc hiệu
+AP và ROC-AUC,"AP là trung bình precision có trọng số theo mức tăng recall. ROC-AUC là diện tích dưới đường ROC, biểu diễn khả năng xếp thư dương cao hơn thư âm."
+Điểm Brier,Trung bình bình phương sai lệch giữa điểm dự đoán và nhãn 0 hoặc 1. Giá trị nhỏ hơn tương ứng với sai số nhỏ hơn.
+Thời gian và tốc độ,"Thời gian đọc, huấn luyện và dự đoán tính theo giây. Tốc độ xử lý tính theo số thư mỗi giây."

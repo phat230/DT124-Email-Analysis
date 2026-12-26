@@ -1,0 +1,139 @@
+{
+  "created_at_utc": "2026-12-06T14:47:58.790297+00:00",
+  "features_file": "results\\final-benchmark-v2-2026-12-06\\synthetic_features.jsonl",
+  "features_sha256": "047fa11d3a3a65b8b959af076f744adf7a43cd3d5dde026f133c044e229153ad",
+  "labels_file": "results\\final-benchmark-v2-2026-12-06\\synthetic_labels.csv",
+  "labels_sha256": "c3eee260ef5b380e72687f7b47c64dad9c5e9d5195c5b0b1553a33db03a0f218",
+  "labeled_messages": 900,
+  "positive_messages": 183,
+  "negative_messages": 717,
+  "unique_groups": 300,
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "feature_schema_version": "metadata_model_features_v2",
+  "inner_seed_rule": "outer_seed*1000 + outer_fold*10; shared across v2 and all informative ablations",
+  "split_unit": "thread_group_id; entire groups stay in one fold at both levels",
+  "outer_repeats_are_not_independent": true,
+  "deduplication": "preparation removed exact-content and normalized Message-ID duplicates",
+  "baseline": "fixed positive if any documented safe-indicator rule fires",
+  "previous_variant": "faithful interim-report model: 15 raw-count features, fixed 0.5 threshold, batch gradient descent",
+  "previous_variant_config": {
+    "l2": 0.5,
+    "learning_rate": 0.2,
+    "max_iter": 400,
+    "threshold": 0.5,
+    "regularization_gradient_scales_by_sample_count": true
+  },
+  "variant_fixed_threshold": "upgraded 33-feature L2 logistic model with fixed 0.5 threshold",
+  "variant": "upgraded 33-feature class-weighted L2 logistic regression with L-BFGS/backtracking optimizer",
+  "threshold_policy": "variant and ablations choose threshold maximizing inner group-OOF phishing F1; ties prefer balanced accuracy then threshold nearest 0.5; variant_fixed_threshold and previous_variant use 0.5",
+  "model_l2": 0.1,
+  "model_max_iter": 200,
+  "optimizer": "L-BFGS with Armijo backtracking",
+  "class_weighting": "balanced inverse-frequency weights estimated from each training partition only",
+  "feature_names": [
+    "url_count_log1p",
+    "unique_url_host_count_log1p",
+    "url_present",
+    "ip_url_ratio",
+    "punycode_url_ratio",
+    "nonstandard_port_url_ratio",
+    "https_url_ratio",
+    "url_host_length_mean",
+    "url_host_length_max",
+    "url_host_label_count_mean",
+    "url_host_longest_label_max",
+    "url_host_digit_ratio",
+    "url_host_hyphen_ratio",
+    "spf_claim_fail_count_log1p",
+    "dkim_claim_fail_count_log1p",
+    "dmarc_claim_fail_count_log1p",
+    "auth_header_present",
+    "auth_claim_syntax_invalid",
+    "dkim_signature_invalid_count_log1p",
+    "reply_to_domain_mismatch",
+    "return_path_domain_mismatch",
+    "reply_to_present",
+    "return_path_present",
+    "received_hop_count_log1p",
+    "sender_domain_count_log1p",
+    "recipient_domain_count_log1p",
+    "subject_present",
+    "subject_length_log1p",
+    "date_syntax_invalid",
+    "attachment_present",
+    "attachment_count_log1p",
+    "risky_attachment_count_log1p",
+    "double_extension_count_log1p"
+  ],
+  "previous_variant_feature_names": [
+    "url_count",
+    "unique_url_host_count",
+    "ip_url_count",
+    "punycode_url_count",
+    "nonstandard_port_url_count",
+    "spf_claim_fail_count",
+    "dkim_claim_fail_count",
+    "auth_header_present",
+    "reply_to_domain_mismatch",
+    "risky_attachment_count",
+    "double_extension_count",
+    "received_hop_count",
+    "sender_domain_count",
+    "authentication_claim_syntax_invalid",
+    "dkim_signature_invalid_count"
+  ],
+  "ablations": {
+    "without_urls": {
+      "status": "evaluated",
+      "removed_features": [
+        "url_count_log1p",
+        "url_host_digit_ratio",
+        "url_host_hyphen_ratio",
+        "url_host_label_count_mean",
+        "url_host_length_max",
+        "url_host_length_mean",
+        "url_host_longest_label_max",
+        "url_present"
+      ]
+    },
+    "without_authentication": {
+      "status": "not_informative_all_removed_features_constant",
+      "removed_features": [
+        "auth_claim_syntax_invalid",
+        "auth_header_present",
+        "dkim_claim_fail_count_log1p",
+        "dkim_signature_invalid_count_log1p",
+        "dmarc_claim_fail_count_log1p",
+        "spf_claim_fail_count_log1p"
+      ]
+    },
+    "without_attachment_metadata": {
+      "status": "not_informative_all_removed_features_constant",
+      "removed_features": [
+        "attachment_count_log1p",
+        "attachment_present",
+        "double_extension_count_log1p",
+        "risky_attachment_count_log1p"
+      ]
+    }
+  },
+  "metrics": [
+    "precision",
+    "recall",
+    "f1_phishing",
+    "specificity",
+    "balanced_accuracy",
+    "average_precision",
+    "roc_auc",
+    "brier_score",
+    "confusion"
+  ],
+  "python_version": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

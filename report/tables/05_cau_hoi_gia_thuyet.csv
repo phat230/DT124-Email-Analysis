@@ -1,0 +1,4 @@
+﻿Câu hỏi nghiên cứu,Giả thuyết,Cách kiểm tra
+RQ1. Tệp EML còn giữ được những thông tin nào?,H1. Các trường cơ bản như From và Date xuất hiện thường xuyên hơn kết quả xác thực và thông tin đính kèm.,"Đếm thư đọc được, thư lỗi, thư vượt giới hạn và số thư có từng trường trong Enron."
+RQ2. V2 có phát hiện được nhiều thư dương hơn trên tập mô phỏng không?,"H2. Ở ngưỡng 0,5, v2 có recall và F1 cao hơn v1. F1 của v2 cũng cao hơn bộ luật.","Dùng cùng nhóm kiểm tra cho các phương án. So sánh F1, precision, recall và số thư báo nhầm, bỏ sót ở ba lần chia."
+RQ3. L-BFGS có giảm thời gian học không?,"H3. Với cùng hàm mục tiêu, L-BFGS cần ít vòng và ít thời gian huấn luyện hơn phương pháp hạ gradient.","Kiểm tra điều kiện hội tụ, số vòng và thời gian của từng cặp. Đo riêng thời gian dự đoán."

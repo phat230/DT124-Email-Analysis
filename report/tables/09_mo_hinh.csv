@@ -1,0 +1,5 @@
+﻿Phương án,Đặc trưng và cách học,Quy tắc quyết định
+Bộ luật,"Bảy chỉ báo định sẵn, không huấn luyện",Có ít nhất một cờ
+V1 giữa kỳ,"15 đặc trưng, hạ gradient toàn bộ tập","Ngưỡng 0,5"
+V2 cố định,"33 đặc trưng, hồi quy logistic với L-BFGS","Ngưỡng 0,5"
+V2 chọn ngưỡng,Cùng cách học với v2 cố định,Chọn ở vòng trong

@@ -1,0 +1,10 @@
+﻿Thuộc tính,Thông tin lần chạy
+Phiên bản,"CMU Enron Email Dataset, 07/05/2015"
+Thời điểm tải,06/12/2026 lúc 19:46:21 giờ Việt Nam
+Nguồn công bố,Trang Enron Email Dataset của CMU [16]
+Nguồn tệp hoàn chỉnh,"Bản sao SnowZeng/enron_mail trên Hugging Face, đường dẫn lưu trong hồ sơ tải dữ liệu"
+Kích thước tệp nén,443.254.787 byte
+Đối chiếu với nguồn chính thức,Trùng kích thước và 22.020.096 byte đầu
+Giới hạn mỗi thư,5 MiB
+Môi trường lần xử lý,"Python 3.13.2, Windows 11, 12 bộ xử lý logic"
+Kích thước JSONL,566.725.533 byte

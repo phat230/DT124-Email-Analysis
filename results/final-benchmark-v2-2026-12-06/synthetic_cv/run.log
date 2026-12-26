@@ -1,0 +1,48 @@
+messages=900 outer_folds=3 inner_folds=2 seeds=[17, 41, 73]
+seed=17 fold=1 model=baseline f1=0.3368 ap=0.2837
+seed=17 fold=1 model=previous_variant f1=0.3368 ap=0.3178 threshold=0.5000 iter=252 converged=True fit_s=0.549704
+seed=17 fold=1 model=variant_fixed_threshold f1=0.4762 ap=0.3961 threshold=0.5000 iter=36 converged=True fit_s=0.167319
+seed=17 fold=1 model=variant f1=0.4324 ap=0.3961 threshold=0.4168 iter=36 converged=True fit_s=0.182389
+seed=17 fold=1 model=without_urls f1=0.3526 ap=0.3361 threshold=0.4137 iter=10 converged=True fit_s=0.051936
+seed=17 fold=2 model=baseline f1=0.3529 ap=0.2686
+seed=17 fold=2 model=previous_variant f1=0.3529 ap=0.3071 threshold=0.5000 iter=252 converged=True fit_s=0.535373
+seed=17 fold=2 model=variant_fixed_threshold f1=0.4964 ap=0.4541 threshold=0.5000 iter=18 converged=True fit_s=0.106070
+seed=17 fold=2 model=variant f1=0.4190 ap=0.4541 threshold=0.6026 iter=18 converged=True fit_s=0.102745
+seed=17 fold=2 model=without_urls f1=0.4388 ap=0.4004 threshold=0.4672 iter=9 converged=True fit_s=0.036091
+seed=17 fold=3 model=baseline f1=0.2708 ap=0.2349
+seed=17 fold=3 model=previous_variant f1=0.2708 ap=0.2897 threshold=0.5000 iter=251 converged=True fit_s=0.546258
+seed=17 fold=3 model=variant_fixed_threshold f1=0.3951 ap=0.4466 threshold=0.5000 iter=18 converged=True fit_s=0.078807
+seed=17 fold=3 model=variant f1=0.3933 ap=0.4466 threshold=0.4704 iter=18 converged=True fit_s=0.075131
+seed=17 fold=3 model=without_urls f1=0.3309 ap=0.3635 threshold=0.5184 iter=10 converged=True fit_s=0.030480
+seed=41 fold=1 model=baseline f1=0.4000 ap=0.3000
+seed=41 fold=1 model=previous_variant f1=0.3652 ap=0.3929 threshold=0.5000 iter=223 converged=True fit_s=0.519295
+seed=41 fold=1 model=variant_fixed_threshold f1=0.4520 ap=0.4154 threshold=0.5000 iter=17 converged=True fit_s=0.113536
+seed=41 fold=1 model=variant f1=0.4265 ap=0.4154 threshold=0.5568 iter=17 converged=True fit_s=0.083345
+seed=41 fold=1 model=without_urls f1=0.3653 ap=0.3800 threshold=0.4621 iter=9 converged=True fit_s=0.041033
+seed=41 fold=2 model=baseline f1=0.4706 ap=0.3644
+seed=41 fold=2 model=previous_variant f1=0.3333 ap=0.3758 threshold=0.5000 iter=221 converged=True fit_s=0.541892
+seed=41 fold=2 model=variant_fixed_threshold f1=0.5238 ap=0.4819 threshold=0.5000 iter=18 converged=True fit_s=0.092592
+seed=41 fold=2 model=variant f1=0.5301 ap=0.4819 threshold=0.5027 iter=18 converged=True fit_s=0.075384
+seed=41 fold=2 model=without_urls f1=0.3871 ap=0.3733 threshold=0.4666 iter=9 converged=True fit_s=0.040606
+seed=41 fold=3 model=baseline f1=0.0659 ap=0.1948
+seed=41 fold=3 model=previous_variant f1=0.0659 ap=0.1826 threshold=0.5000 iter=326 converged=True fit_s=0.761441
+seed=41 fold=3 model=variant_fixed_threshold f1=0.2763 ap=0.2079 threshold=0.5000 iter=17 converged=True fit_s=0.080624
+seed=41 fold=3 model=variant f1=0.2740 ap=0.2079 threshold=0.5786 iter=17 converged=True fit_s=0.077631
+seed=41 fold=3 model=without_urls f1=0.2619 ap=0.1991 threshold=0.4848 iter=10 converged=True fit_s=0.037100
+seed=73 fold=1 model=baseline f1=0.2353 ap=0.2286
+seed=73 fold=1 model=previous_variant f1=0.2314 ap=0.2478 threshold=0.5000 iter=279 converged=True fit_s=0.674725
+seed=73 fold=1 model=variant_fixed_threshold f1=0.3743 ap=0.3543 threshold=0.5000 iter=34 converged=True fit_s=0.191268
+seed=73 fold=1 model=variant f1=0.3820 ap=0.3543 threshold=0.4847 iter=34 converged=True fit_s=0.179667
+seed=73 fold=1 model=without_urls f1=0.2381 ap=0.3021 threshold=0.5547 iter=10 converged=True fit_s=0.045274
+seed=73 fold=2 model=baseline f1=0.2759 ap=0.2489
+seed=73 fold=2 model=previous_variant f1=0.2759 ap=0.2689 threshold=0.5000 iter=262 converged=True fit_s=0.568543
+seed=73 fold=2 model=variant_fixed_threshold f1=0.4872 ap=0.4665 threshold=0.5000 iter=19 converged=True fit_s=0.101386
+seed=73 fold=2 model=variant f1=0.3933 ap=0.4665 threshold=0.4299 iter=19 converged=True fit_s=0.123647
+seed=73 fold=2 model=without_urls f1=0.3333 ap=0.3287 threshold=0.4850 iter=10 converged=True fit_s=0.049027
+seed=73 fold=3 model=baseline f1=0.4423 ap=0.3237
+seed=73 fold=3 model=previous_variant f1=0.3944 ap=0.3692 threshold=0.5000 iter=224 converged=True fit_s=0.608656
+seed=73 fold=3 model=variant_fixed_threshold f1=0.4444 ap=0.3700 threshold=0.5000 iter=21 converged=True fit_s=0.137991
+seed=73 fold=3 model=variant f1=0.4767 ap=0.3700 threshold=0.4866 iter=21 converged=True fit_s=0.125506
+seed=73 fold=3 model=without_urls f1=0.4155 ap=0.3824 threshold=0.4832 iter=9 converged=True fit_s=0.043086
+ablation=without_authentication status=not_informative_all_removed_features_constant
+ablation=without_attachment_metadata status=not_informative_all_removed_features_constant

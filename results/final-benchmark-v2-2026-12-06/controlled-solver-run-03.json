@@ -1,0 +1,32 @@
+{
+  "seed": 73,
+  "model_order": [
+    "gradient_descent",
+    "lbfgs"
+  ],
+  "rows": 5000,
+  "columns": 33,
+  "matrix_and_labels_sha256": "21ed56b147a0e004236b07bcd3b45c927755a2fd6681f500c4d19564b331507b",
+  "positives": 797,
+  "models": {
+    "gradient_descent": {
+      "fit_wall_seconds": 10.959224999998696,
+      "predict_wall_seconds": 0.051833100034855306,
+      "iterations": 339,
+      "converged_by_common_gradient_target": true,
+      "final_objective": 0.5976165458766125,
+      "gradient_inf_norm": 4.699650926711556e-07
+    },
+    "lbfgs": {
+      "fit_wall_seconds": 0.5218660000246018,
+      "predict_wall_seconds": 0.03475960006471723,
+      "iterations": 8,
+      "converged_by_common_gradient_target": true,
+      "final_objective": 0.5976165458757976,
+      "gradient_inf_norm": 6.52784948457219e-08
+    }
+  },
+  "speed_ratio_gd_over_lbfgs": 21.000074730835227,
+  "absolute_objective_difference": 8.149037000748649e-13,
+  "max_absolute_score_difference": 8.78859683084432e-07
+}

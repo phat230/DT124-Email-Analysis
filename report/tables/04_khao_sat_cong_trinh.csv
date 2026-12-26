@@ -1,0 +1,12 @@
+﻿Công trình,Phương pháp và kết quả công bố,Liên hệ với đồ án
+Agarwal và Vasek (2026) [1],Đối chiếu 15.126 tên miền với dữ liệu hạ tầng. Trung vị thời gian hoạt động ước tính là một ngày.,Ghi rõ số trường hợp còn thiếu dữ liệu khi tính tỷ lệ.
+Halvorson và cộng sự (2015) [2],"Trong tháng đầu, các tên miền dùng đuôi mới có khả năng bị đưa vào danh sách chặn cao hơn gấp đôi nhóm dùng đuôi cũ.",Bản EML không cho biết tên miền đã đăng ký bao lâu.
+Vissers và cộng sự (2017) [3],"Qua 14 tháng, 20 chiến dịch chiếm ít nhất 80,04% số đăng ký .eu bị đưa vào danh sách chặn.",Thư cùng chiến dịch thường giống nhau. Em giữ các thư liên quan trong cùng phần chia.
+Chiew và cộng sự (2019) [4],"Phương pháp HEFS chọn 10 trong 48 đặc trưng. Random Forest phân loại đúng 94,6% số trang trong phép thử.",Có thể bỏ bớt đặc trưng rồi đo lại trên cùng tập để xem kết quả thay đổi ra sao.
+Li và cộng sự (2019) [5],"Kết hợp URL và HTML trên tập 50K-PD, mô hình đạt độ chính xác 97,30%, bỏ sót 4,46% và báo nhầm 1,61%.",DT124 không tải trang đích nên thiếu phần HTML của trang.
+Fette và cộng sự (2007) [6],"PILFER dùng đặc điểm thư và liên kết. Khi thêm kết quả SpamAssassin, tỷ lệ bỏ sót giảm từ 8,5% xuống 3,6% (Bảng 1).",Đối chiếu số thư bị bỏ sót khi kết hợp đầu thư và URL.
+Gascon và cộng sự (2018) [7],Hồ sơ người gửi giúp phát hiện 90% thư giả mạo với dưới một lần báo nhầm trên 10.000 thư.,Cần có lịch sử đáng tin cậy của từng người gửi mới lập được hồ sơ tương tự.
+Lee và cộng sự (2021) [8],"Trên EES 2020, thêm văn bản và URL nâng recall từ 98,78% lên 99,32% ở cùng mức báo nhầm 0,1% (Hình 7).",Cần xem số cảnh báo nhầm cùng với số thư phát hiện được.
+Zhang và cộng sự (2025) [9],"Trên tập ban đầu, cấu hình dùng đặc trưng tĩnh đạt F1 là 99,448% khi phát hiện email độc hại (Bảng 5).",Định nghĩa thư độc hại ở đây rộng hơn lớp phishing trong đồ án.
+Pajola và cộng sự (2025) [10],"Khi học trên tám tập cũ rồi kiểm tra trên 11.502 thư tiếng Anh của E-PhishLLM, sáu bộ phân loại đều có F1 không quá 0,75 (Hình 4b).",Việc chia lại cùng một bộ thư chưa đo được ảnh hưởng của việc đổi nguồn.
+Bountakas và Xenakis (2023) [11],"HELPHED kết hợp các mô hình bằng bỏ phiếu mềm, đạt F1 là 0,9942 trên tập gồm 32.051 thư thường và 3.460 thư phishing.",Cần nêu rõ số thư của từng lớp trong phép thử.
